@@ -1,0 +1,8 @@
+[submodule "codenex-images-ui"]
+	path = codenex-images-ui
+	url = https://github.com/Nikunj2003/codenex-images-ui.git
+	branch = main
+[submodule "codenex-images-api"]
+	path = codenex-images-api
+	url = https://github.com/Nikunj2003/codenex-images-api.git
+	branch = main
